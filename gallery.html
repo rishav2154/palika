@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery - Pavika Engineering</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#001f3f;
+    color:white;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#002b55;
+    padding:18px 30px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.navbar a:hover{
+    color:#66b3ff;
+}
+
+/* HEADER */
+.gallery-header{
+    text-align:center;
+    padding:80px;
+}
+
+.gallery-header h1{
+    font-size:50px;
+    margin-bottom:40px;
+}
+
+.gallery-header p{
+    font-size:25px;
+    color:#d9d9d9;
+}
+
+/* HEADER IMAGE */
+.header-image{
+    width:100%;
+    max-width:1500px;
+    height:800px;
+    margin:30px auto;
+    border-radius:20px;
+    overflow:hidden;
+    border:2px solid rgba(255,255,255,0.15);
+}
+
+.header-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* GALLERY */
+.gallery-section{
+    width:90%;
+    margin:auto;
+    padding-bottom:50px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.gallery-card{
+    background:rgba(255,255,255,0.08);
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.gallery-card:hover{
+    transform:translateY(-5px);
+}
+
+.gallery-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.gallery-card h3{
+    padding:15px;
+    text-align:center;
+}
+
+/* FOOTER */
+footer{
+    background:#002040;
+    padding:35px;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.footer-left{
+    max-width:450px;
+}
+
+.footer-left h3,
+.footer-right h3{
+    margin-bottom:12px;
+}
+
+.footer-left p{
+    margin-bottom:8px;
+}
+
+.footer-right a{
+    display:block;
+    color:#d9d9d9;
+    text-decoration:none;
+    margin-bottom:10px;
+}
+
+.footer-right a:hover{
+    color:white;
+}
+
+.copyright{
+    width:100%;
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,0.15);
+    margin-top:25px;
+    padding-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="product.html">Products</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- HEADER -->
+<div class="gallery-header">
+    <h1>Our Gallery</h1>
+    <p>
+        Explore our pharmaceutical machinery, manufacturing excellence,
+        production capabilities, and engineering expertise.
+    </p>
+</div>
+
+<!-- HEADER IMAGE -->
+<div class="header-image">
+    <img src="pe.jpeg" alt="Header Image">
+</div>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+
+<div class="gallery-grid">
+
+<div class="gallery-card"><img src="  ACP.png"></div>
+
+<div class="gallery-card"><img src="ALU.png"></div>
+<div class="gallery-card"><img src="ATC.png"><></div>
+<div class="gallery-card"><img src="Auto Coater.png"></div>
+<div class="gallery-card"><img src="Ayurvedic Tablet Machine.png"></div>
+<div class="gallery-card"><img src="Blister Pack Machine.png"><></div>
+<div class="gallery-card"><img src="BPM.png"></div>
+<div class="gallery-card"><img src="Fluid Bed Dryer.png"></div>
+<div class="gallery-card"><img src="Rapid Mixer Granulator.png">></div>
+<div class="gallery-card"><img src="Roll Compactor 1.png"></div>
+<div class="gallery-card"><img src="Strip Packing.png"></div>
+<div class="gallery-card"><img src="sst.png"></div>
+<div class="gallery-card"><img src="Tray Dryer.png"></div>
+<div class="gallery-card"><img src="Veterinary Tablet Machine.png"></div>
+<div class="gallery-card"><img src="Blister Pack Machine.png"></div>
+<div class="gallery-card"><img src="Camphor Tablet Machine.png"></div>
+<div class="gallery-card"><img src="Lab Scale Pilot Tablet Press.png"></div>
+<div class="gallery-card"><img src="Double Sided Rotary Tableting 1.png"></div>
+<div class="gallery-card"><img src="Manual Capsule Filling.png"></div>
+<div class="gallery-card"><img src="Automatic Capsule Filling.png"></div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-left">
+    <h3>Contact</h3>
+
+    <p>
+        Address: L7, Goyal Plaza,
+        Judges Bunglow Rd,
+        Vastrapur,
+        Ahmedabad,
+        Gujarat 380015
+    </p>
+
+    <p>Phone: +91 9033921920</p>
+</div>
+
+<div class="footer-right">
+    <h3>Legal</h3>
+
+    <a href="privacy policy.html">Privacy Policy</a>
+    <a href="tc.html">Terms & Conditions</a>
+</div>
+
+<div class="copyright">
+    <p>
+        © All Rights Reserved 2026 –
+        Pavika Engineering Pharmaceutical Machinery Manufacturers
+    </p>
+</div>
+
+</footer>
+
+</body>
+</html>

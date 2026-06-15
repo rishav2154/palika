@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pavika Engineering - Blog</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0b1f3a;
+    color:white;
+    line-height:1.6;
+}
+
+/* Navigation */
+nav{
+    background:#061428;
+    padding:15px 40px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#4db8ff;
+}
+
+/* Header */
+.header{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.header p{
+    max-width:800px;
+    margin:auto;
+}
+
+/* Blog Grid */
+.blog-container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    padding:20px 0 60px;
+}
+
+.blog-box{
+    background:#102b52;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.blog-box:hover{
+    transform:translateY(-5px);
+}
+
+.blog-box img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.blog-content{
+    padding:20px;
+}
+
+.blog-content h3{
+    margin-bottom:10px;
+}
+
+.blog-content p{
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.read-more{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    background:#1e88e5;
+    padding:10px 15px;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.read-more:hover{
+    background:#42a5f5;
+}
+
+/* Footer */
+footer{
+    background:#061428;
+    padding:30px 40px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.footer-left,
+.footer-right{
+    flex:1;
+    min-width:250px;
+}
+
+.footer-left h3,
+.footer-right h3{
+    margin-bottom:15px;
+}
+
+.footer-left p{
+    margin-bottom:8px;
+}
+
+.footer-right{
+    margin-left:auto;
+    text-align:right;
+}
+
+.footer-right a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:10px;
+}
+
+.footer-right a:hover{
+    color:#4db8ff;
+}
+
+
+.copyright{
+    width:100%;
+    text-align:center;
+    margin-top:25px;
+    padding-top:15px;
+    border-top:1px solid #29476d;
+    font-size:14px;
+    white-space:nowrap;
+    overflow-x:auto;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="product.html">Products</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- Header -->
+<section class="header">
+    <h1>Our Blogs</h1>
+    <p>
+        Explore the latest insights, innovations, and updates from
+        Pavika Engineering Pharmaceutical Machinery Manufacturers.
+    </p>
+</section>
+
+<!-- Blog Section -->
+<section class="blog-container">
+
+    <!-- Blog 1 -->
+    <div class="blog-box">
+        <img src="Pesticide Tablet Machine.png" >
+        <div class="blog-content">
+            <h3>Why  Pesticide Tablet Machines Are the Backbone of Pharma Manufacturing?</h3>
+            <p> </p>
+            <a href="b1.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 2 -->
+    <div class="blog-box">
+        <img src="Roll Compactor 1.png ">
+        <div class="blog-content">
+            <h3>Role of Roll Compactors in Chemical Manufacturing Industry</h3>
+            <p></p>
+            <a href="b2.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 3 -->
+    <div class="blog-box">
+        <img src="Roll Compactor.png  ">
+        <div class="blog-content">
+            <h3>Use of  Roll Compactors in Food Industries</h3>
+            <p></p>
+            <a href="b3.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 4 -->
+    <div class="blog-box">
+        <img src="Camphor Tablet Machine.png" >
+        <div class="blog-content">
+            <h3>Why Choosing the Right Camphor Tablet Machine Manufacturer Matters?</h3>
+            <p></p>
+            <a href="b4.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 5 -->
+    <div class="blog-box">
+        <img src="Roll Compactor.png " >
+        <div class="blog-content">
+            <h3>How Roll Compaction Technology is Transforming Dry Granulation? </h3>
+            <p> </p>
+            <a href="b5.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 6 -->
+    <div class="blog-box">
+        <img src="Ayurvedic Tablet Machine.png" >
+        <div class="blog-content">
+            <h3>How to Choose the Right Ayurvedic Tablet Machine for Your Business?
+            </h3>
+             
+            <a href="b6.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 7 -->
+    <div class="blog-box">
+        <img src="Blister Pack Machine.png" >
+        <div class="blog-content">
+            <h3>How to Choose the Right Blister Pack Machine Supplier? </h3>
+            <p> </p>
+            <a href="b7.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 8 -->
+    <div class="blog-box">
+        <img src="Lab Scale Pilot Tablet Press.png" >
+        <div class="blog-content">
+            <h3>
+            High-Performance Lab Scale Pilot Tablet Press in Pharmaceutical Industry
+
+</h3>
+            <p> </p>
+            <a href="b8.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 9 -->
+    <div class="blog-box">
+        <img src="Auto Coater.png">
+        <div class="blog-content">
+            <h3>How Auto Coater Machines Support Pharmaceutical Quality Standards?</h3>
+            <p> </p>
+            <a href="b9.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 10 -->
+    <div class="blog-box">
+        <img src="pepm.jpeg" >
+        <div class="blog-content">
+            <h3>Pavika Machinery: Features, Benefits & Applications</h3>
+            <p> </p>
+            <a href="b10.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 11 -->
+    <div class="blog-box">
+        <img src="Fluid Bed Dryer.png" >
+        <div class="blog-content">
+            <h3>What is a Fluid Bed Dryer and How Does It Work?</h3>
+            <p> </p>
+            <a href="b11.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 12 -->
+    <div class="blog-box">
+        <img src="Strip Packing.png" >
+        <div class="blog-content">
+            <h3>How to Choose the Right Strip Packing?
+</h3>
+            <p> </p>
+            <a href="b12.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 13 -->
+    <div class="blog-box">
+        <img src="Rapid Mixer Granulator.png" >
+        <div class="blog-content">
+            <h3>Choosing the Right  Rapid Mixer Granulation Equipment for Your Manufacturing Goals
+
+</h3>
+            <p></p>
+            <a href="b13.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 14 -->
+    <div class="blog-box">
+        <img src="Fluid Bed Dryer.png" >
+        <div class="blog-content">
+            <h3>Top 5 Reasons Manufacturers Are Switching to Fluid Bed Dryers </h3>
+            <p> </p>
+            <a href="b14.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+    <!-- Blog 15 -->
+    <div class="blog-box">
+        <img src="pavika logo.jpeg" >
+        <div class="blog-content">
+            <h3>Why Pavika is the Preferred Choice for Machines Worldwide?</h3>
+            <p> </p>
+            <a href="b15.html" class="read-more">📖 Read More</a>
+        </div>
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <div class="footer-container">
+
+        <!-- Left Side -->
+        <div class="footer-left">
+            <h1>Contact</h1>
+
+            <p>
+                Address: L7, Goyal Plaza, Judges Bunglow Rd,
+                Vastrapur, Ahmedabad, Gujarat 380015
+            </p>
+
+            <p>
+                Phone :
+                <a href="tel :+919033921920" style="color:white;">
+                    +91 9033921920
+                </a>
+            </p>
+        </div>
+
+        <!-- Right Side -->
+        <div class="footer-right">
+            <h1>Legal</h1>
+
+            <a href="privacy policy.html">Privacy Policy</a>
+
+            <a href="tc.html">
+                Terms & Conditions
+            </a>
+
+            
+        </div>
+
+    </div>
+
+    <div class="copyright">
+       <h3> &copy; All Rights Reserved 2026 - Pavika Engineering Pharmaceutical Machinery Manufacturers
+       </h3>
+    </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Pavika Engineering</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#001f3f;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#002b55;
+    padding:18px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.navbar a:hover{
+    color:#00d4d4;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+/* CONTACT SECTION */
+
+.contact-container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    padding-bottom:40px;
+}
+
+.form-box,
+.info-box{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:10px;
+}
+
+.form-box h2,
+.info-box h2{
+    color:#00d4d4;
+    margin-bottom:20px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    background:#00d4d4;
+    color:black;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:white;
+}
+
+/* QUICK INFO */
+
+.info-content{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.info-card{
+    background:rgba(255,255,255,0.08);
+    padding:18px;
+    border-radius:10px;
+    border-left:4px solid #00d4d4;
+}
+
+.info-card h3{
+    color:#00d4d4;
+    margin-bottom:8px;
+}
+
+.info-card p{
+    line-height:1.8;
+}
+
+/* MAP */
+
+.map-section{
+    width:90%;
+    margin:40px auto;
+    text-align:center;
+}
+
+.map-section h2{
+    color:#00d4d4;
+    margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#002040;
+    padding:35px;
+    margin-top:40px;
+}
+
+.footer-grid{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+.footer-left{
+    width:45%;
+    text-align:left;
+}
+
+.footer-left h3{
+    margin-bottom:15px;
+    color:#00d4d4;
+}
+
+.footer-left p{
+    line-height:1.8;
+}
+
+.footer-right{
+    width:45%;
+    text-align:right;
+}
+
+.footer-right h3{
+    margin-bottom:15px;
+    color:#00d4d4;
+}
+
+.footer-right a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:10px;
+}
+
+.footer-right a:hover{
+    color:#00d4d4;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:25px;
+    padding-top:20px;
+    border-top:1px solid rgba(255,255,255,0.2);
+}
+
+@media(max-width:768px){
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .footer-left,
+    .footer-right{
+        width:100%;
+        text-align:left;
+        margin-bottom:25px;
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+
+<div class="navbar">
+
+    <a href="index.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="product.html">Products</a>
+     <a href="blog.html">Blog</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+
+</div>
+
+<!-- HERO -->
+
+<div class="hero">
+
+    <h1>Contact Us</h1>
+
+    <p>Reach out for quotes, technical specifications and support.</p>
+
+</div>
+
+<!-- CONTACT SECTION -->
+
+<div class="contact-container">
+
+    <!-- FORM -->
+
+    <div class="form-box">
+
+        <h2>Contact Form</h2>
+
+        <input type="text" placeholder="Full Name">
+
+        <input type="text" placeholder="Company Name">
+
+        <input type="text" placeholder="Email / Phone">
+
+        <select>
+            <option>Country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+        </select>
+
+        <select>
+            <option>Machine/Product Interest</option>
+            <option>Tablet Press</option>
+            <option>Fluid Bed Dryer</option>
+            <option>Coating Pan</option>
+            <option>Blender</option>
+        </select>
+
+        <textarea rows="5" placeholder="Message / Requirement"></textarea>
+
+        <input type="file">
+
+        <label>
+            <input type="checkbox">
+            I agree to Privacy Policy
+        </label>
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+    <!-- QUICK INFO -->
+
+    <div class="info-box">
+
+        <h2>Quick Info</h2>
+
+        <div class="info-content">
+
+            <div class="info-card">
+                <h3>📍 Address</h3>
+                <p>
+                    L7, Goyal Plaza,<br>
+                    Judges Bunglow Rd,<br>
+                    Vastrapur,<br>
+                    Ahmedabad,<br>
+                    Gujarat 380015
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>📞 Phone</h3>
+                <p>+91 9033921920</p>
+            </div>
+
+            <div class="info-card">
+                <h3>📧 Email</h3>
+                <p>sales@pavikaengineering.com</p>
+            </div>
+
+            <div class="info-card">
+                <h3>🕐 Business Hours</h3>
+                <p>
+                    Monday – Saturday<br>
+                    9:00 AM – 6:00 PM IST
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- LOCATION -->
+
+<div class="map-section">
+
+    <h2>Our Location</h2>
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=YOUR_MAP_LINK_HERE"
+        width="90%"
+        height="300"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <!-- CONTACT LEFT -->
+
+        <div class="footer-left">
+
+            <h1>Contact</h1>
+
+            <p>
+                Address: L7, Goyal Plaza,<br>
+                Judges Bunglow Rd,<br>
+                Vastrapur,<br>
+                Ahmedabad,<br>
+                Gujarat 380015
+            </p>
+
+            <br>
+
+            <p>
+                Phone: +91 9033921920
+            </p>
+
+        </div>
+
+        <!-- LEGAL RIGHT -->
+
+        <div class="footer-right">
+
+            <h1>Legal</h1>
+
+          <a href="privacy policy.html">Privacy Policy</a>
+
+    <a href="tc.html">Terms & Conditions</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 All Rights Reserved -
+        Pavika  Engineering  Pharmaceutical Machinery Manufacturers
+
+
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
